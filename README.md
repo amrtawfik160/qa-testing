@@ -1,3 +1,6 @@
+<!-- moved-to-skills -->
+> **This repository has moved.** The skill now lives in [`amrtawfik160/skills`](https://github.com/amrtawfik160/skills/tree/main/skills/qa-testing). This repository is archived and no longer updated. Install with `npx skills add amrtawfik160/skills --skill qa-testing`.
+
 # qa-testing
 
 An agent skill for hands-on product QA. The agent tests your product like a real user in a real browser, then reports bugs, UX friction, and copy issues, each backed by a screenshot or a video timestamp.
